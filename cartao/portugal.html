@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071015">
+  <meta name="description" content="Clemilton Silva, Cortexis Tech. Produtos próprios e software à medida.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clemilton Silva · Cortexis Tech">
+  <meta property="og:description" content="Produtos próprios e software à medida. Vamos conversar.">
+  <title>Clemilton Silva · Cortexis Tech</title>
+  <style>
+    :root{color-scheme:dark;--ink:#f4f8fa;--muted:#a8b7be;--aqua:#4fd3e2;--teal:#247f90}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:28px 18px;background:radial-gradient(ellipse at 50% 0%,rgba(36,127,144,.2),transparent 42%),#071015;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .frame{width:min(100%,460px)}
+    .card{position:relative;isolation:isolate;overflow:hidden;padding:clamp(26px,7vw,38px);border:1px solid rgba(145,184,197,.2);border-radius:26px;background:linear-gradient(145deg,rgba(20,36,45,.98),rgba(10,19,24,.98));box-shadow:0 28px 80px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.04)}
+    .card:before{content:"";position:absolute;z-index:-1;top:-126px;right:-110px;width:280px;height:280px;border:1px solid rgba(79,211,226,.13);border-radius:50%;box-shadow:0 0 0 28px rgba(79,211,226,.025),0 0 0 58px rgba(79,211,226,.02)}
+    .topline{display:flex;align-items:center;gap:16px;margin-bottom:46px}
+    .logo{display:block;width:164px;height:auto}
+    .eyebrow{margin:0 0 11px;color:var(--aqua);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    h1{margin:0;font-size:clamp(34px,9vw,44px);font-weight:650;letter-spacing:-.055em;line-height:1.04}
+    .role{max-width:310px;margin:14px 0 29px;color:var(--muted);font-size:15px;line-height:1.65}
+    .rule{height:1px;margin:0 0 23px;background:linear-gradient(90deg,rgba(79,211,226,.52),rgba(145,184,197,.08) 78%,transparent)}
+    .section-label{margin:0 0 12px;color:#7f969f;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+    nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    a{color:inherit;text-decoration:none}
+    .action{display:flex;min-width:0;min-height:54px;align-items:center;gap:11px;padding:12px 13px;border:1px solid rgba(145,184,197,.17);border-radius:13px;background:rgba(255,255,255,.025);transition:transform .18s ease,border-color .18s ease,background .18s ease}
+    .action:hover{transform:translateY(-2px);border-color:rgba(79,211,226,.48);background:rgba(79,211,226,.06)}
+    .action:focus-visible,.site:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+    .action svg{width:19px;height:19px;flex:0 0 auto;color:var(--aqua)}
+    .action span{overflow:hidden;font-size:12px;font-weight:600;text-overflow:ellipsis;white-space:nowrap}
+    .primary{grid-column:1/-1;min-height:58px;padding:13px 16px;border-color:transparent;background:linear-gradient(110deg,#247f90,#1b6878);box-shadow:0 9px 24px rgba(24,111,128,.2)}
+    .primary svg{color:#fff}
+    .primary span{font-size:14px}
+    .save{grid-column:1/-1;justify-content:center;background:transparent}
+    .site-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:27px;padding-top:20px;border-top:1px solid rgba(145,184,197,.12)}
+    .site-caption{color:#7f969f;font-size:11px}
+    .site{color:var(--aqua);font-size:12px;font-weight:650}
+    .footnote{margin:18px 0 0;color:#71858d;font-size:11px;text-align:center;letter-spacing:.02em}
+    @media(max-width:360px){.topline{margin-bottom:36px}.logo{width:145px}.action{gap:8px;padding:11px 9px}.action span{font-size:11px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <main class="card">
+      <div class="topline">
+        <img class="logo" src="../img/brand/logo-principal-dark.svg" alt="Cortexis Tech">
+      </div>
+      <p class="eyebrow">Tecnologia que entende o negócio</p>
+      <h1>Clemilton<br>Silva</h1>
+      <p class="role">Cortexis Tech · Produtos próprios · Software à medida</p>
+      <div class="rule"></div>
+      <p class="section-label">Vamos conversar</p>
+      <nav aria-label="Contactos">
+        <a class="action primary" href="https://wa.me/351911181236" aria-label="Conversar pelo WhatsApp: +351 911 181 236">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 8.5c.3-.5.6-.5.9-.5.2 0 .4 0 .5.4l.7 1.5c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.7-.7c.2-.2.4-.2.7-.1l1.4.7c.3.2.4.3.4.5 0 .3-.2.8-.5 1-.4.3-.9.5-1.5.4-1-.1-2.2-.7-3.3-1.7-1.1-1-1.8-2.2-2-3.2-.1-.7.1-1.3.4-1.8Z" fill="currentColor"/></svg>
+          <span>Chamar no WhatsApp</span>
+        </a>
+        <a class="action" href="mailto:contacto@cortexistech.com">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7 7.5 6 7.5-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>E-mail</span>
+        </a>
+        <a class="action" href="tel:+351911181236">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8 9.7 7l-1.6 2a14 14 0 0 0 6.9 6.9l2-1.6 3.2 2.5-.8 3.1c-.2.7-.9 1.1-1.6 1-7.9-1.4-13.9-7.4-15.3-15.3-.1-.7.3-1.4 1-1.6l3.7-.2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Ligar</span>
+        </a>
+        <a class="action save" href="contacto-pt.vcf" download>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5v10m0 0 3.5-3.5M12 13.5 8.5 10M5 15.5v3A2 2 0 0 0 7 20.5h10a2 2 0 0 0 2-2v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Guardar contacto</span>
+        </a>
+      </nav>
+      <div class="site-row">
+        <span class="site-caption">Conheça a Cortexis Tech</span>
+        <a class="site" href="https://www.cortexistech.com">Visitar o site <span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+    <p class="footnote">Tecnologia com propósito. Relações de confiança.</p>
+  </div>
+</body>
+</html>
