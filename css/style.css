@@ -1,5 +1,6 @@
 /* ============================================================
-   Cortexis Tech — tokens
+   Cortexis Tech — tokens (legado; preferir cx.css)
+   Marca: C stroke 4.4 · bolinha #247f90 / #4fd3e2 (= TECH)
    ============================================================ */
 :root {
   --void: #ffffff;
@@ -1122,6 +1123,10 @@ main > .contact:first-child {
 }
 .contact-info a:hover {
   color: var(--cyan);
+}
+
+.contact-card-link {
+  margin-top: 24px;
 }
 
 .contact-form {

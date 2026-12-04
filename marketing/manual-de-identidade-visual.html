@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual de Identidade Visual — Cortexis Tech</title>
+  <style>
+    :root {
+      --navy: #122433;
+      --navy-dark: #050608;
+      --navy-mid: #174a66;
+      --teal: #247f90;
+      --aqua: #4fd3e2;
+      --soft: #54b8c5;
+      --paper: #ffffff;
+      --mist: #f7f9f9;
+      --pale: #edf3f5;
+      --ink: #122433;
+      --muted: #52636e;
+      --line: #dce4e7;
+      color: var(--ink);
+      background: #e7ecee;
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { margin: 0; }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 12mm auto;
+      padding: 16mm 17mm 18mm;
+      overflow: hidden;
+      background: var(--paper);
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child { page-break-after: auto; break-after: auto; }
+
+    .page-dark {
+      background: var(--navy-dark);
+      color: #eef1f4;
+    }
+
+    .page-number {
+      position: absolute;
+      right: 17mm;
+      bottom: 8mm;
+      color: #819099;
+      font: 8px/1 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .12em;
+    }
+
+    .page-dark .page-number { color: #77868f; }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 15mm;
+      color: var(--teal);
+      font: 700 8px/1.2 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .page-dark .topline { color: var(--aqua); }
+
+    .topline img { display: block; width: auto; height: 25px; }
+
+    .cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20mm 19mm 15mm;
+      background: var(--navy-dark);
+      color: #eef1f4;
+    }
+
+    .cover::after {
+      position: absolute;
+      right: -78mm;
+      bottom: -106mm;
+      width: 220mm;
+      height: 220mm;
+      border: 1px solid rgba(79, 211, 226, .18);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .cover-brand { width: auto; height: 39px; }
+
+    .cover-kicker {
+      margin: 0 0 10mm;
+      color: var(--aqua);
+      font: 700 9px/1.4 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p { position: relative; z-index: 1; }
+
+    h1, h2, h3 {
+      font-family: "Bricolage Grotesque", Inter, Arial, sans-serif;
+    }
+
+    h1 {
+      max-width: 150mm;
+      margin: 0;
+      font-size: 41px;
+      font-weight: 650;
+      letter-spacing: -.055em;
+      line-height: .98;
+    }
+
+    .cover-subtitle {
+      max-width: 120mm;
+      margin: 9mm 0 0;
+      color: #bac4c9;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .cover-meta {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 5mm;
+      border-top: 1px solid rgba(238, 241, 244, .18);
+      color: #aeb9bf;
+      font: 8px/1.4 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .06em;
+    }
+
+    .eyebrow {
+      margin: 0 0 3mm;
+      color: var(--teal);
+      font: 700 8px/1.3 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .page-dark .eyebrow { color: var(--aqua); }
+
+    h2 {
+      margin: 0 0 4mm;
+      font-size: 25px;
+      font-weight: 650;
+      letter-spacing: -.045em;
+      line-height: 1.08;
+    }
+
+    h3 {
+      margin: 0 0 2mm;
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0 0 3mm;
+      font-size: 9.5px;
+      line-height: 1.55;
+    }
+
+    .lead {
+      max-width: 164mm;
+      margin-bottom: 8mm;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .page-dark .lead { color: #b7c1c6; }
+
+    .rule { height: 1px; margin: 6mm 0; background: var(--line); }
+    .page-dark .rule { background: rgba(238, 241, 244, .16); }
+
+    .brand-logo {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: var(--logo-height, 34px);
+    }
+
+    .logo-stage {
+      display: grid;
+      min-height: 47mm;
+      place-items: center;
+      padding: 8mm;
+      border-radius: 3mm;
+      background: var(--navy-dark);
+    }
+
+    .logo-stage-light { background: var(--mist); }
+
+    .signature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5mm;
+      margin-top: 5mm;
+    }
+
+    .signature-card {
+      min-height: 57mm;
+      padding: 5mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: var(--mist);
+    }
+
+    .signature-card-dark {
+      border-color: #1c2a33;
+      background: #10151c;
+      color: #eef1f4;
+    }
+
+    .signature-card .caption {
+      margin: 0 0 5mm;
+      color: var(--muted);
+      font: 700 7px/1.3 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .signature-card-dark .caption { color: #96a4ac; }
+
+    .center-stage {
+      display: grid;
+      min-height: 32mm;
+      place-items: center;
+    }
+
+    .center-stage-tall { min-height: 44mm; }
+
+
+    .square-stage {
+      display: grid;
+      min-height: 44mm;
+      place-items: center;
+      border-radius: 2mm;
+      background: var(--pale);
+    }
+
+    .square-stage img { display: block; width: 44mm; height: 44mm; }
+
+    .symbol-stage {
+      display: grid;
+      width: 38mm;
+      height: 38mm;
+      margin: 0 auto;
+      place-items: center;
+      border-radius: 9mm;
+      background: var(--pale);
+    }
+
+    .symbol-stage img { display: block; width: 19mm; height: 19mm; }
+
+    .caption {
+      color: var(--muted);
+      font-size: 8px;
+      line-height: 1.45;
+    }
+
+    .page-dark .caption { color: #b7c1c6; }
+
+    .callout {
+      padding: 4mm 5mm;
+      border-left: 2px solid var(--teal);
+      background: var(--pale);
+    }
+
+    .callout p:last-child { margin-bottom: 0; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5mm;
+    }
+
+    .geometry-grid .label + ul,
+    .geometry-grid .label + p {
+      margin-top: 0;
+      font-size: 9.5px;
+      line-height: 1.55;
+    }
+
+    .geometry-grid .label + ul {
+      margin-bottom: 0;
+      padding-inline-start: 0;
+    }
+
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4mm;
+    }
+
+    .tile {
+      padding: 4mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: var(--paper);
+    }
+
+    .tile-soft { background: var(--mist); }
+    .tile p:last-child { margin-bottom: 0; }
+
+    .label {
+      margin-bottom: 2mm;
+      color: var(--teal);
+      font: 700 7px/1.3 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 3mm;
+      align-items: stretch;
+      margin: 4mm 0;
+    }
+
+    .product {
+      display: flex;
+      flex-direction: column;
+      min-height: 25mm;
+      padding: 3mm;
+      border-top: 2px solid var(--soft);
+      background: var(--mist);
+    }
+
+    .product strong {
+      display: block;
+      min-height: 1.25em;
+      margin-bottom: 1.5mm;
+      font-size: 10px;
+    }
+
+    .product span {
+      display: block;
+      min-height: 2.9em;
+      color: var(--muted);
+      font-size: 8px;
+      line-height: 1.45;
+    }
+
+    .service-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2mm;
+      margin-top: 3mm;
+    }
+
+    .service-chips span {
+      padding: 1.6mm 2.5mm;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      color: var(--muted);
+      font-size: 8px;
+    }
+
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3mm;
+      margin: 4mm 0;
+    }
+
+    .swatch {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: #fff;
+    }
+
+    .swatch-color { height: 17mm; }
+
+    .swatch-info { padding: 2.5mm; }
+
+    .swatch-info strong {
+      display: block;
+      font-size: 8px;
+    }
+
+    .swatch-info code {
+      display: block;
+      margin-top: 1mm;
+      color: var(--muted);
+      font: 7px "JetBrains Mono", Menlo, monospace;
+    }
+
+    .type-sample {
+      padding: 4mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: var(--mist);
+    }
+
+    .type-display { font: 600 21px/1.1 "Bricolage Grotesque", Inter, Arial, sans-serif; letter-spacing: -.04em; }
+    .type-body { font: 10px/1.5 Inter, Arial, sans-serif; }
+    .type-mono { font: 8px/1.4 "JetBrains Mono", Menlo, monospace; letter-spacing: .05em; }
+
+    .mock-site {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: #fff;
+    }
+
+    .mock-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4mm;
+      padding: 4mm;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .mock-nav .brand-logo { --logo-height: 27px; }
+
+    .mock-nav span {
+      color: var(--muted);
+      font-size: 7px;
+    }
+
+    .mock-hero {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 5mm;
+      padding: 6mm 4mm;
+    }
+
+    .mock-hero h3 { font-size: 16px; }
+
+    .mock-hero p { color: var(--muted); font-size: 8px; }
+
+    .mock-panel {
+      display: grid;
+      min-height: 31mm;
+      padding: 3mm;
+      gap: 2mm;
+      border-radius: 2mm;
+      background: var(--pale);
+    }
+
+    .mock-panel span {
+      min-height: 8mm;
+      padding: 2mm;
+      border-radius: 1mm;
+      background: #fff;
+      color: var(--muted);
+      font-size: 7px;
+    }
+
+    .social-sample {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 58mm;
+      min-height: 76mm;
+      margin: 0 auto;
+      padding: 5mm;
+      border-radius: 3mm;
+      background: var(--navy-dark);
+      color: #eef1f4;
+    }
+
+    .social-sample img { width: auto; height: 22px; align-self: flex-start; }
+
+    .social-sample .micro {
+      margin: 0 0 2mm;
+      color: var(--aqua);
+      font: 700 7px/1.3 "JetBrains Mono", Menlo, monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .social-sample h3 { max-width: 46mm; font-size: 19px; }
+
+    .social-sample .social-foot {
+      padding-top: 3mm;
+      border-top: 1px solid rgba(238, 241, 244, .2);
+      color: #b7c1c6;
+      font-size: 8px;
+    }
+
+    .email-sample {
+      display: flex;
+      align-items: center;
+      gap: 4mm;
+      padding: 5mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: #fff;
+    }
+
+    .email-sample img { width: auto; height: 24px; }
+
+    .email-rule { width: 1px; height: 12mm; background: var(--line); }
+
+    .email-copy strong { display: block; font-size: 9px; }
+    .email-copy span { display: block; margin-top: 1mm; color: var(--muted); font-size: 7px; }
+
+    .cover-sample {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 67mm;
+      padding: 6mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      background: #fff;
+    }
+
+    .cover-sample img { width: auto; height: 31px; align-self: flex-start; }
+    .cover-sample h3 { max-width: 80mm; font-size: 20px; }
+    .cover-sample p { color: var(--muted); font-size: 8px; }
+
+    .check-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+      margin-top: 4mm;
+    }
+
+    .check {
+      display: flex;
+      gap: 2.5mm;
+      padding: 3mm;
+      border: 1px solid var(--line);
+      border-radius: 2mm;
+      font-size: 8px;
+      line-height: 1.45;
+    }
+
+    .check b { color: var(--teal); }
+
+    .do-not {
+      margin-top: 4mm;
+      padding: 4mm;
+      border-radius: 2mm;
+      background: #f5f7f8;
+    }
+
+    .do-not ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm 6mm;
+      margin: 2mm 0 0;
+      padding-left: 4mm;
+      color: var(--muted);
+      font-size: 8px;
+      line-height: 1.5;
+    }
+
+    .small-note {
+      color: var(--muted);
+      font-size: 7.5px;
+      line-height: 1.45;
+    }
+
+    @media print {
+      @page { size: A4; margin: 0; }
+      html, body { width: 210mm; margin: 0; background: #fff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    @media screen {
+      .page { box-shadow: 0 2mm 8mm rgba(18, 36, 51, .12); }
+    }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div>
+      <img class="cover-brand" src="../img/brand/logo-principal-dark.svg" alt="Cortexis Tech">
+    </div>
+    <div>
+      <p class="cover-kicker">Diretrizes oficiais · versão 1.1</p>
+      <h1>Manual de<br>identidade visual</h1>
+      <p class="cover-subtitle">Sistema de marca e aplicações para produtos digitais, marketing, redes sociais, sites e materiais comerciais.</p>
+    </div>
+    <div class="cover-meta">
+      <span>CORTEXIS TECH</span>
+      <span>04 DE DEZEMBRO DE 2026</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>01 / Sistema de marca</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Princípio central</p>
+    <h2>Uma marca-mãe.<br>Um portfólio claro.</h2>
+    <p class="lead">Cortexis Tech assina a comunicação institucional e organiza produtos e serviços. A consistência vem do mesmo símbolo, nome, paleta e tipografia — não da criação de um logo diferente para cada oferta.</p>
+
+    <div class="logo-stage">
+      <img class="brand-logo" src="../img/brand/logo-principal-dark.svg" alt="Assinatura completa Cortexis Tech em fundo escuro" style="--logo-height:40px">
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Arquitetura de marca</p>
+    <div class="callout">
+      <h3>Cortexis Tech</h3>
+      <p>Marca principal: empresa de tecnologia que desenvolve produtos digitais e soluções sob medida.</p>
+    </div>
+    <div class="product-list">
+      <div class="product"><strong>Cortexis Ops</strong><span>Suíte modular de gestão para empresas e operações.</span></div>
+      <div class="product"><strong>Finanças Fácil</strong><span>Aplicativo para organizar as finanças e acompanhar gastos pessoais.</span></div>
+      <div class="product"><strong>TechClínica</strong><span>Soluções de software para clínicas e consultórios, adaptadas à rotina.</span></div>
+    </div>
+    <h3>Serviços e frentes de atuação</h3>
+    <div class="service-chips">
+      <span>Sites e landing pages</span><span>Aplicativos móveis</span><span>MVPs</span>
+      <span>Agentes de IA</span><span>Software sob medida</span><span>Manutenção e suporte</span>
+    </div>
+    <div class="rule"></div>
+    <div class="two-col">
+      <div><p class="label">Regra de leitura</p><p><strong>Cortexis Tech → nome da solução → benefício.</strong> Apresente primeiro quem assina, depois o que está sendo oferecido e para quem serve.</p></div>
+      <div><p class="label">Regra de identidade</p><p>Produtos e serviços podem ter nomes próprios em texto, mas não criam novos símbolos, cores de marca ou assinaturas concorrentes.</p></div>
+    </div>
+    <span class="page-number">CORTEXIS TECH · 02</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>02 / Assinaturas</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Sistema de logos</p>
+    <h2>Composições para cada formato.<br>O mesmo nome completo.</h2>
+    <p class="lead">A assinatura principal é empilhada: “TECH” fica abaixo de “cortexis”, alinhado à direita, depois de um traço turquesa. É a mesma em todos os formatos; só a versão de cor muda conforme o fundo. A composição quadrada e o símbolo são ativos específicos.</p>
+
+    <div class="signature-grid">
+      <div class="signature-card signature-card-dark">
+        <p class="caption">A · Principal · fundo escuro</p>
+        <div class="center-stage"><img class="brand-logo" src="../img/brand/logo-principal-dark.svg" alt="Assinatura principal em fundo escuro" style="--logo-height:44px"></div>
+        <p class="caption">Capas, telas escuras, campanhas e redes sociais.</p>
+      </div>
+      <div class="signature-card">
+        <p class="caption">B · Principal · fundo claro</p>
+        <div class="center-stage">
+          <img class="brand-logo" src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech, assinatura principal empilhada" style="--logo-height:44px">
+        </div>
+        <p class="caption">Site, documentos, relatórios e assinatura de e-mail.</p>
+      </div>
+      <div class="signature-card">
+        <p class="caption">C · Quadrada · nome completo</p>
+        <div class="square-stage"><img src="../img/brand/logo-square-light.svg" alt="Logo Cortexis Tech em composição quadrada"></div>
+        <p class="caption">Avatar institucional e aplicações quadradas com o nome visível.</p>
+      </div>
+      <div class="signature-card signature-card-dark">
+        <p class="caption">D · Símbolo · uso restrito</p>
+        <div class="center-stage center-stage-tall"><div class="symbol-stage"><img src="../img/brand/simbolo.svg" alt="Símbolo C com ponto turquesa"></div></div>
+        <p class="caption">Favicon, ícone de app e foto de perfil quando o espaço não comporta o nome.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:5mm">
+      <p><strong>Não é uma família de marcas.</strong> A assinatura principal (A e B) e a quadrada (C) mantêm o nome “Cortexis Tech”; D é apenas o símbolo institucional e deve ser acompanhado do nome no contexto do perfil ou da página.</p>
+    </div>
+    <span class="page-number">CORTEXIS TECH · 03</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>03 / Construção e proteção</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Proporção, espaço e tamanho</p>
+    <h2>Preservar o desenho.<br>Dar espaço para a leitura.</h2>
+    <p class="lead">Os logos são vetores desenhados. Não redesenhe o “C”, não digite o nome para imitar o lettering e não ajuste o ponto manualmente.</p>
+
+    <div class="two-col geometry-grid">
+      <div class="tile tile-soft">
+        <p class="label">Geometria do símbolo</p>
+        <ul>
+          <li>Traço do “C”: <strong>4,4 unidades</strong>.</li>
+          <li>Ponto turquesa: raio <strong>3,2 unidades</strong>.</li>
+          <li>Assinatura principal: viewBox de <strong>121,5 × 34,2</strong>.</li>
+          <li>“TECH”: Public Sans Bold em contorno, corpo <strong>10,2</strong>, espaçamento <strong>1,6</strong>, alinhado à direita com o fim de “cortexis”.</li>
+          <li>Traço: espessura <strong>1,4</strong>, na altura do meio de “TECH”, do início de “cortexis” até <strong>3,4</strong> antes do “T”.</li>
+          <li>Preservar escala proporcional; nunca esticar ou comprimir.</li>
+        </ul>
+      </div>
+      <div class="tile tile-soft">
+        <p class="label">Área de proteção</p>
+        <p>Manter ao redor da assinatura uma margem mínima equivalente ao diâmetro do ponto turquesa (<strong>6,4 unidades do símbolo</strong>). Não colocar texto, bordas, fotos ou botões dentro dessa margem.</p>
+        <p class="small-note">A margem é uma referência proporcional: aumente o respiro em capas e peças institucionais.</p>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Tamanhos mínimos recomendados para prova</p>
+    <div class="three-col">
+      <div class="tile"><h3>Principal em tela</h3><p>Altura mínima recomendada: <strong>28 px</strong> (cerca de 100 px de largura). Abaixo disso “TECH” perde leitura: usar o símbolo.</p></div>
+      <div class="tile"><h3>Principal impressa</h3><p>Largura mínima recomendada: <strong>30 mm</strong>. Conferir se “TECH” e o traço continuam nítidos na prova física.</p></div>
+      <div class="tile"><h3>Símbolo</h3><p>Para ícones, testar em <strong>16, 24 e 32 px</strong>. Usar apenas o arquivo de símbolo, sem tentar reduzir o logo completo.</p></div>
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Evitar</p>
+    <div class="do-not">
+      <ul>
+        <li>Separar o ponto do “C” ou mudar sua posição.</li>
+        <li>Remover “TECH” de peças de assinatura.</li>
+        <li>Alterar cores, contorno, proporção ou espaçamento.</li>
+        <li>Aplicar o logo sem contraste ou sobre área visualmente carregada.</li>
+        <li>Criar um logo diferente para cada produto ou serviço.</li>
+        <li>Recolocar “TECH” ao lado do nome, em linha única.</li>
+        <li>Remover o traço, mudar sua cor ou separá-lo de “TECH”.</li>
+      </ul>
+    </div>
+    <p class="small-note" style="margin-top:4mm">Os mínimos acima são limites de produção recomendados; sempre validar impressão física, compressão de imagem e contraste no dispositivo final.</p>
+    <span class="page-number">CORTEXIS TECH · 04</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>04 / Cor e contraste</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Paleta institucional</p>
+    <h2>Cor com função.<br>Contraste antes do efeito.</h2>
+    <p class="lead">As cores da assinatura variam conforme o fundo para manter contraste. Não troque as cores entre versões nem use o turquesa como substituto do nome.</p>
+
+    <p class="label">Cores da assinatura</p>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="swatch-color" style="background:#122433"></div><div class="swatch-info"><strong>Azul profundo · logo em fundo claro</strong><code>#122433</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#247f90"></div><div class="swatch-info"><strong>Turquesa · ponto / TECH em claro</strong><code>#247F90</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#eef1f4"></div><div class="swatch-info"><strong>Branco frio · logo em fundo escuro</strong><code>#EEF1F4</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#4fd3e2"></div><div class="swatch-info"><strong>Aqua · ponto / TECH em escuro</strong><code>#4FD3E2</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#174a66"></div><div class="swatch-info"><strong>Azul de apoio</strong><code>#174A66</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#54b8c5"></div><div class="swatch-info"><strong>Turquesa suave · interface</strong><code>#54B8C5</code></div></div>
+    </div>
+
+    <div class="two-col">
+      <div class="tile tile-soft">
+        <p class="label">Fundos claros</p>
+        <p>Usar logo escuro (<strong>#122433</strong>) e ponto/TECH em turquesa (<strong>#247F90</strong>). Fundos recomendados: branco, cinza-claro e azul muito pálido.</p>
+      </div>
+      <div class="tile" style="background:#10151c;color:#eef1f4;border-color:#26333b">
+        <p class="label" style="color:#4fd3e2">Fundos escuros</p>
+        <p>Usar logo claro (<strong>#EEF1F4</strong>) e ponto/TECH em aqua (<strong>#4FD3E2</strong>). Conferir contraste e evitar fotografias complexas sob a assinatura.</p>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Cores de interface auxiliares</p>
+    <div class="service-chips">
+      <span>Branco #FFFFFF</span><span>Neve #F7F9F9</span><span>Névoa #EDF3F5</span>
+      <span>Preto azulado #050608</span><span>Superfície #0A0D12</span><span>Superfície #10151C</span>
+    </div>
+    <p class="small-note" style="margin-top:5mm">As cores auxiliares organizam superfícies e componentes digitais. Elas não alteram as combinações do logo principal.</p>
+    <span class="page-number">CORTEXIS TECH · 05</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>05 / Tipografia e voz</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Sistema editorial</p>
+    <h2>Clareza técnica.<br>Tom humano.</h2>
+    <p class="lead">A marca deve parecer competente sem soar distante. Fale do problema real, explique a solução e use termos técnicos apenas quando ajudam a decisão.</p>
+
+    <div class="two-col">
+      <div class="type-sample">
+        <p class="label">Títulos · Bricolage Grotesque</p>
+        <p class="type-display">Tecnologia que organiza<br>o trabalho de verdade.</p>
+      </div>
+      <div class="type-sample">
+        <p class="label">Texto · Inter</p>
+        <p class="type-body">Explicamos o que o sistema faz, para quem foi criado e como melhora a rotina. Preferimos frases curtas, exemplos concretos e benefícios verificáveis.</p>
+      </div>
+    </div>
+    <div class="type-sample" style="margin-top:4mm">
+      <p class="label">Dados e microtexto · JetBrains Mono</p>
+      <p class="type-mono">PRODUTO / MÓDULO / STATUS / DATA</p>
+    </div>
+
+    <div class="rule"></div>
+    <div class="two-col">
+      <div>
+        <p class="label">Como escrever</p>
+        <div class="tile tile-soft">
+          <p><strong>Prefira:</strong> “Acompanhe ordens de serviço, estoque e custos em um só fluxo.”</p>
+          <p><strong>Evite:</strong> frases grandiosas sem explicar a entrega ou promessas que não possam ser comprovadas.</p>
+        </div>
+      </div>
+      <div>
+        <p class="label">Hierarquia de mensagem</p>
+        <div class="tile tile-soft">
+          <p><strong>1.</strong> Problema ou oportunidade do público.</p>
+          <p><strong>2.</strong> Solução Cortexis Tech ou produto aplicável.</p>
+          <p><strong>3.</strong> Resultado, prova ou próximo passo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:5mm">
+      <p><strong>O lettering do logo é exclusivo.</strong> Nunca substituir “Cortexis Tech” por texto digitado como se fosse o logo; usar o arquivo vetorial. As fontes acima são para títulos, corpo e dados.</p>
+    </div>
+    <span class="page-number">CORTEXIS TECH · 06</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>06 / Canais digitais</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Site, mobile e redes sociais</p>
+    <h2>Reconhecimento em cada tela.</h2>
+    <p class="lead">A assinatura completa abre o relacionamento. A mesma assinatura serve do desktop ao celular; em toda peça de campanha, Cortexis Tech continua claramente identificável.</p>
+
+    <div class="two-col">
+      <div>
+        <p class="label">Site institucional · desktop</p>
+        <div class="mock-site">
+          <div class="mock-nav">
+            <img class="brand-logo" src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech" style="--logo-height:26px">
+            <span>Produtos&nbsp;&nbsp; Serviços&nbsp;&nbsp; Sobre&nbsp;&nbsp; Contato</span>
+          </div>
+          <div class="mock-hero">
+            <div><h3>A operação da sua empresa num só acesso.</h3><p>Cortexis Ops · sistemas sob medida · tecnologia aplicada.</p></div>
+            <div class="mock-panel"><span style="background:#122433"></span><span>Operação</span><span>Indicadores</span></div>
+          </div>
+        </div>
+        <p class="small-note" style="margin-top:2mm">Logo completo no cabeçalho; o conteúdo apresenta o serviço ou produto.</p>
+      </div>
+      <div>
+        <p class="label">Site institucional · mobile</p>
+        <div class="tile" style="min-height:69mm;background:#050608;color:#eef1f4;padding:5mm">
+          <img class="brand-logo" src="../img/brand/logo-principal-dark.svg" alt="Cortexis Tech, assinatura principal empilhada" style="--logo-height:40px">
+          <div class="rule" style="margin-top:5mm"></div>
+          <p style="color:#b7c1c6">Menu</p>
+          <h3 style="font-size:17px">A tecnologia deve caber na rotina.</h3>
+          <p style="color:#b7c1c6">A mesma assinatura, na versão para fundo escuro.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <div class="two-col">
+      <div>
+        <p class="label">Post de campanha · 4:5</p>
+        <div class="social-sample">
+          <img src="../img/brand/logo-principal-dark.svg" alt="Cortexis Tech">
+          <div><p class="micro">Gestão para operações</p><h3>Sua operação inteira. Um só acesso.</h3></div>
+          <div class="social-foot"><strong>Cortexis Ops</strong> · Conheça a plataforma</div>
+        </div>
+      </div>
+      <div>
+        <p class="label">Perfil e identificadores</p>
+        <div class="tile tile-soft">
+          <h3>Avatar</h3><p>Usar apenas o símbolo “C” dentro do espaço circular ou quadrado do perfil. Manter o nome completo “Cortexis Tech” no nome da conta e na biografia.</p>
+          <div class="symbol-stage" style="width:24mm;height:24mm;margin:3mm 0"><img src="../img/brand/simbolo.svg" alt="Símbolo Cortexis" style="width:12mm;height:12mm"></div>
+          <h3>Favicon e app icon</h3><p>Usar o símbolo, sem palavras. Conferir em 16, 24 e 32 px; não usar miniatura do logo completo.</p>
+        </div>
+      </div>
+    </div>
+    <span class="page-number">CORTEXIS TECH · 07</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>07 / Marketing e materiais</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Aplicações para comunicação</p>
+    <h2>Uma assinatura consistente.<br>Mensagens por público.</h2>
+    <p class="lead">O logo identifica quem comunica; o título e a imagem adaptam a mensagem ao público. A assinatura deve manter contraste e área de proteção em todos os formatos.</p>
+
+    <div class="two-col">
+      <div>
+        <p class="label">Capa de proposta / apresentação</p>
+        <div class="cover-sample">
+          <img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech">
+          <div><h3>Tecnologia que simplifica a operação.</h3><p>PROPOSTA · SISTEMAS E SERVIÇOS DIGITAIS</p></div>
+        </div>
+        <p class="small-note" style="margin-top:2mm">Logo completo no topo; título e dados alinhados ao mesmo eixo.</p>
+      </div>
+      <div>
+        <p class="label">Assinatura de e-mail</p>
+        <div class="email-sample">
+          <img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech">
+          <span class="email-rule"></span>
+          <div class="email-copy"><strong>Nome Sobrenome</strong><span>Cargo · Cortexis Tech</span><span>email@cortexistech.com</span></div>
+        </div>
+        <p class="small-note" style="margin-top:2mm">Preferir a assinatura principal em tamanho legível e dados de contato em texto simples.</p>
+
+        <div class="callout" style="margin-top:6mm">
+          <h3>Slides e documentos</h3>
+          <p>Na capa, usar o logo completo. Em páginas internas, pode-se usar um rodapé discreto; evite repetir o símbolo grande em cada slide.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Regras por canal</p>
+    <div class="three-col">
+      <div class="tile"><h3>Site</h3><p>Logo completo em cabeçalho e rodapé. Produto como título ou navegação, sem redesenhar o símbolo.</p></div>
+      <div class="tile"><h3>Marketing</h3><p>Logo completo na peça. Uma mensagem por arte, benefício direto e CTA claro.</p></div>
+      <div class="tile"><h3>Proposta</h3><p>Logo completo na capa; hierarquia forte entre solução, escopo e próximo passo.</p></div>
+    </div>
+    <div class="three-col" style="margin-top:3mm">
+      <div class="tile"><h3>Redes sociais</h3><p>Logo completo em posts e capas; “C” somente no avatar, acompanhado do nome da conta.</p></div>
+      <div class="tile"><h3>Produto digital</h3><p>Cortexis Tech assina o produto; o nome da solução é tipografia editorial ou de interface.</p></div>
+      <div class="tile"><h3>Impressos</h3><p>Usar arte vetorial, revisar contraste e provar no tamanho final antes da tiragem.</p></div>
+    </div>
+    <span class="page-number">CORTEXIS TECH · 08</span>
+  </section>
+
+  <section class="page">
+    <div class="topline"><span>08 / Governança</span><img src="../img/brand/logo-principal-light.svg" alt="Cortexis Tech"></div>
+    <p class="eyebrow">Uso, arquivos e controle final</p>
+    <h2>Consistência é uma decisão<br>de toda a equipe.</h2>
+    <p class="lead">Antes de publicar ou enviar qualquer material, use esta lista de revisão. Quando houver dúvida, retorne à assinatura principal.</p>
+
+    <div class="check-list">
+      <div class="check"><b>01</b><span>O nome Cortexis Tech está completo sempre que a peça usa a assinatura?</span></div>
+      <div class="check"><b>02</b><span>O “C” sozinho está restrito a avatar, favicon ou ícone?</span></div>
+      <div class="check"><b>03</b><span>O logo está proporcional, nítido e com área de proteção?</span></div>
+      <div class="check"><b>04</b><span>A versão clara/escura foi escolhida conforme o fundo?</span></div>
+      <div class="check"><b>05</b><span>O nome do produto aparece como informação, sem criar outro logo?</span></div>
+      <div class="check"><b>06</b><span>Texto, contraste e CTA funcionam no tamanho e dispositivo finais?</span></div>
+    </div>
+
+    <div class="rule"></div>
+    <p class="label">Arquivos de referência no projeto</p>
+    <div class="two-col">
+      <div class="tile tile-soft">
+        <h3>Logos vetoriais</h3>
+        <p><code>img/brand/logo-principal-light.svg</code><br>
+        <code>img/brand/logo-principal-dark.svg</code><br>
+        <code>img/brand/logo-square-light.svg</code><br>
+        <code>img/brand/logo-square-dark.svg</code></p>
+      </div>
+      <div class="tile tile-soft">
+        <h3>Símbolo e ícones</h3>
+        <p><code>img/brand/simbolo.svg</code><br>
+        <code>img/favicon.svg</code><br>
+        <code>img/favicon-32.png</code><br>
+        <code>img/apple-touch-icon.png</code></p>
+      </div>
+    </div>
+
+    <div class="do-not">
+      <p class="label">Não fazer</p>
+      <ul>
+        <li>Não reconstruir o logo em editores de texto ou apresentações.</li>
+        <li>Não mudar o texto, paleta ou geometria para cada campanha.</li>
+        <li>Não publicar rascunhos, capturas de tela ou imagens desfocadas.</li>
+        <li>Não criar identidade autônoma para produto sem revisão da marca.</li>
+      </ul>
+    </div>
+
+    <div class="rule"></div>
+    <div class="two-col">
+      <div><p class="label">Documento</p><p>Manual de Identidade Visual Cortexis Tech · Versão 1.1 · 04 de dezembro de 2026. A 1.1 substitui a assinatura horizontal (“TECH” ao lado do nome) pela empilhada; os arquivos <code>logo-horizontal-*</code> ficam só como legado até a migração das peças.</p></div>
+      <div><p class="label">Aplicação</p><p>Diretriz oficial para marketing, web, produto, vendas e comunicação institucional.</p></div>
+    </div>
+    <p class="small-note" style="margin-top:5mm">Os layouts apresentados são modelos de aplicação. Para produção, utilizar os arquivos vetoriais originais e revisar exportação, contraste e tamanho final.</p>
+    <span class="page-number">CORTEXIS TECH · 09</span>
+  </section>
+</body>
+</html>

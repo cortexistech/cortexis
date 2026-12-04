@@ -1,5 +1,11 @@
 /* =========================================================
    Cortexis Tech — base visual compartilhada (todas as páginas)
+
+   Marca (img/brand):
+   - Símbolo: C stroke-width 4.4, bolinha r 3.2
+   - Claro: ink #122433 · accent/TECH/bolinha #247f90
+   - Escuro: ink #eef1f4 · accent/TECH/bolinha #4fd3e2
+   - Favicon: stroke 4.6, bolinha r 3.2
    ========================================================= */
 :root{
   --bg:#ffffff; --bg2:#f7f9f9; --bg3:#edf3f5;

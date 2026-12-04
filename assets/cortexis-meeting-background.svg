@@ -26,7 +26,7 @@
     <circle cx="1735" cy="300" r="4"/>
   </g>
 
-  <image href="../img/brand/logo-horizontal-light.svg" x="76" y="58" width="390" height="105" preserveAspectRatio="xMinYMid meet"/>
+  <image href="../img/brand/logo-horizontal-light.svg?v=brand58" x="76" y="58" width="390" height="105" preserveAspectRatio="xMinYMid meet"/>
 
   <g font-family="Inter, Arial, Helvetica, sans-serif">
     <text x="78" y="362" fill="#52636e" font-size="15" font-weight="500" letter-spacing=".15">Sistemas de gestão · Software sob medida</text>
